@@ -14,6 +14,8 @@
 </p>
 
 <p align="center">
+  📄 <a href="https://arxiv.org/abs/2612.16466">Paper (arXiv)</a> ·
+  🤗 <a href="https://huggingface.co/datasets/zoro0209/omnisg-human-eval">Data and human annotations</a><br>
   AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)
 </p>
 
@@ -260,7 +262,7 @@ tests/          unit tests (offline)
 - [x] text · image · video · 3D · RGB-D parsing with the Node-First pipeline
 - [x] web demo, local models (vLLM / LMDeploy / SGLang / Ollama)
 - [x] paper configurations, sample lists, and reproduction scripts
-- [ ] human annotations and model outputs on Hugging Face
+- [x] human annotations and model outputs on [Hugging Face](https://huggingface.co/datasets/zoro0209/omnisg-human-eval)
 - [ ] PyPI release, Dockerfile
 
 ## License
